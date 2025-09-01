@@ -1,0 +1,34 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+mygpuenv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large data files
+# (Provide download instructions in README instead)
+*.csv
+*.feather
+
+# IDE specific files
+.vscode/
+.idea/
+*.DS_Store
+
+# Catboost logs
+catboost_info/
+
+# Project Log
+explanation.md
+
+# Project Pipeline History
+ML_Pipeline_v1/
+ML_Pipeline_v2/
+ML_Pipeline_v3/
